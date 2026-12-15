@@ -309,7 +309,7 @@
     font-family: var(--font-display);
     font-size: clamp(55px, 10vw, 140px);
     font-weight: 900;
-    line-height: 1.05;
+    line-height: 1.55;
     letter-spacing: -0.03em;
     color: var(--charcoal);
     position: relative;
@@ -454,13 +454,17 @@
   position: absolute;
 
   right: 5%;
-  top: 50%;
-
-  transform: translateY(-50%);
+  top: 180px;
 
   width: min(600px, 38vw);
 
   z-index: 2;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1.5rem;
 }
 
 
@@ -1277,6 +1281,30 @@
     grid-template-columns: 1fr 2fr;
     gap: 6rem;
     margin-top: 4rem;
+  }
+
+  /* Experience Summary Counter */
+  .experience-summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(135deg, var(--accent), var(--ink));
+    color: var(--ivory);
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: var(--font-mono);
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 71, 255, 0.15);
+  }
+
+  .summary-icon {
+    font-size: 16px;
+  }
+
+  .summary-text strong {
+    font-weight: 600;
   }
 
   .exp-timeline {
